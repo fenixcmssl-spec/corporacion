@@ -1,0 +1,8 @@
+{
+  "sidebar": {
+    "dashboard": "Painel", "blog": "Blog", "post": "Post", "pages": "Páginas",
+    "media": "Mídia", "license": "Licença Fenix", "ecommerce": "Fenix E-commerce",
+    "realestate": "Fenix Imobiliária", "ads": "Fenix Anúncios", "auction": "Fenix Leilão",
+    "hotel": "Fenix Hotel", "restaurant": "Fenix Restaurante", "settings": "Configurações", "language": "Idioma"
+  }
+}

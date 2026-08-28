@@ -1,0 +1,8 @@
+{
+  "sidebar": {
+    "dashboard": "Bacheca", "blog": "Blog", "post": "Articolo", "pages": "Pagine",
+    "media": "Media", "license": "Licenza Fenix", "ecommerce": "Fenix E-commerce",
+    "realestate": "Fenix Immobiliare", "ads": "Fenix Annunci", "auction": "Fenix Asta",
+    "hotel": "Fenix Hotel", "restaurant": "Fenix Ristorante", "settings": "Impostazioni", "language": "Lingua"
+  }
+}
