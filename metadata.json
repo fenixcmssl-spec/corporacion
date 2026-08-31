@@ -1,0 +1,6 @@
+{
+  "name": "FenixCMS SaaS Multi-Tenant",
+  "description": "Enterprise Multi-tenant, Multi-domain, Multilingual E-Commerce SaaS & CMS with strict storeId isolation, WooCommerce-inspired /padmin, dynamic themes, plugins ecosystem, and Next.js Route Handlers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
